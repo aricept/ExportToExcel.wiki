@@ -8,7 +8,7 @@ Creates an empty object. The `Name` property may be set manually, and data added
 ### `XlSheet(IEnumerable<object>)`
 Creates an object with the given data, with no name. If not set manually, one is generated based on the underlying type of objects passed in.
 
-### `XlSheet(string name, IEnumerable<object>)
+### `XlSheet(string name, IEnumerable<object>)`
 Creates fully implemented sheet, with user-defined name and provided data.
 
 ## Properties
@@ -19,7 +19,7 @@ The name that will be applied to the spreadsheet tab. If not supplied, this will
 The base type of the data supplied to the spreadsheet. Readonly.
 
 ## Methods
-### IEnumerable<object> Data()`
+### `IEnumerable<object> Data()`
 Retrieves the current list of data stored in the XlSheet.
 
 ### `void Data(IEnumerable<object> newData)`
