@@ -11,7 +11,7 @@ Creates file from template, to be saved and backed up.
 
 `string backup`: the directory in which to save a backup copy of the spreadsheet. This may be an AppSettings key, a virtual path, or an absolute path.
 
-### `XlFileInfo(string source, string name, XlSaveMethod method = XlSaveMethod.Local)
+### `XlFileInfo(string source, string name, XlSaveMethod method = XlSaveMethod.Local)`
 Creates a file from template, which may be saved or downloaded.
 
 `string source`: a string representing the template source, which may be an AppSettings key, a virtual path, or an absolute path to the template file. If one cannot be found, will create a blank template using reflection. 
